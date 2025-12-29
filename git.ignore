@@ -1,0 +1,13 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment (if you have one)
+venv/
+env/
+
+# Ignore trained ML model files (optional but recommended)
+*.pkl
+
+# Ignore environment variables
+.env
